@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><title>Mavi Ufuk-1'in içi</title>
+<meta name="claude:search" content="Dört motorlu, beyaz kabuklu Mavi Ufuk-1 İHA'sının dokunulabilir 3D modeli. Kişi bir kutu bulma görevini adım adım izler, modeli döndürür, parçalara ayırır, bir parçaya dokununca ne işe yaradığını anlatan kart açılır; güç ve bilgi yollarını ayrı ayrı izler. Drone anatomisi, patlatılmış görünüm, exploded view, 3D parça gezgini.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700&display=swap">
+<style>
+@font-face{font-family:Kanit;src:url(fonts/kanit-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Kanit;src:url(fonts/kanit-latin-ext-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02CC,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:Kanit;src:url(fonts/kanit-latin-600-normal.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Kanit;src:url(fonts/kanit-latin-ext-600-normal.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02CC,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:Kanit;src:url(fonts/kanit-latin-900-italic.woff2) format("woff2");font-weight:900;font-style:italic;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Kanit;src:url(fonts/kanit-latin-ext-900-italic.woff2) format("woff2");font-weight:900;font-style:italic;font-display:swap;unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02CC,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+:root{color-scheme:light dark;--bg:light-dark(#dce7ff,#121317);--ink:light-dark(#15171c,#f2f3f6);--mut:light-dark(#575c68,#a9afbd);--pan:light-dark(#ffffff,#1d2027);--line:light-dark(#d4d5d6,#373b46);--blue:light-dark(#1e3a8a,#8fa6ea);--red:light-dark(#6b1a1a,#e88f8f);--on:light-dark(#ffffff,#121317);--floor:light-dark(#c9d7f7,#1b1d23)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Kanit,system-ui,sans-serif;overflow:hidden}
+button,input{font:inherit;color:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#geri{position:absolute;left:12px;bottom:12px;z-index:5;padding:10px 14px;border:1px solid #c9c9c4;border-radius:8px;background:#fff;color:#15171c;text-decoration:none;font-size:14px}
+.gorev #geri{display:none}
+</style></head><body>
+<span aria-hidden="true" style="position:absolute;left:-999px;font:400 9px Anton">BAAL İHA<b style="font:700 9px Inter">İı</b></span>
+<style>
+#app{position:relative;height:100%;display:grid;grid-template-rows:minmax(0,1fr) auto auto}
+#stage{position:relative;overflow:hidden}
+#cv{position:absolute;inset:0;width:100%;height:100%;touch-action:none;display:block}
+header{position:absolute;left:16px;top:12px;pointer-events:none;max-width:min(60vw,420px)}
+h1{font:italic 900 clamp(30px,5vw,50px)/1 Kanit,sans-serif;margin:0}
+header p{margin:4px 0 0;color:var(--mut);font-size:14px}
+#dots button{position:absolute;left:0;top:0;width:36px;height:36px;margin:-18px;border:0;background:none;padding:0}
+#dots button::after{content:"";position:absolute;inset:11px;border-radius:50%;background:var(--pan);border:3px solid var(--blue)}
+#dots .own::after{border-color:var(--red)}
+#dots span{position:absolute;left:30px;top:6px;white-space:nowrap;background:var(--ink);color:var(--bg);font-size:13px;padding:1px 7px;border-radius:4px;opacity:0;pointer-events:none}
+#dots button:hover span,#dots button:focus-visible span{opacity:1}
+#fab{position:absolute;right:12px;bottom:12px;display:flex;gap:8px}#fab button{background:var(--pan)}
+#izle{pointer-events:auto;margin-top:10px;height:44px;padding:0 18px;border:0;border-radius:8px;background:var(--red);color:var(--on);font-weight:700}
+.gorev #izle,.gorev #fab,.gorev #bar{display:none}
+#msg{position:absolute;inset:40% 16px auto;text-align:center;color:var(--mut)}
+</style>
+<div id="app"><div id="stage"><canvas id="cv" aria-label="Mavi Ufuk-1 İHA'sının döndürülebilir 3D modeli"></canvas>
+<header><h1>Mavi Ufuk-1'in içi</h1><p id="hint">Bir parçaya dokun, kartı açılsın. Sürükleyip döndür.</p><button id="izle">Görevi izle</button></header>
+<div id="dots"></div><a id="geri" href="index.html">← Siteye dön</a><div id="fab"><button id="kb" aria-pressed="true">Dış kabuk</button><button id="home">Sıfırla</button></div><div id="msg" role="status">Model yükleniyor…</div>
+<style>
+#card{position:absolute;right:16px;top:16px;width:min(350px,calc(100% - 32px));background:var(--pan);border:1px solid var(--line);border-radius:12px;padding:18px;overflow:auto;height:fit-content;max-height:calc(100% - 160px)}
+#card[hidden]{display:none}
+#card h2{font:italic 900 28px/1.05 Kanit,sans-serif;margin:8px 44px 2px 0}
+#card .tag{display:inline-block;font-size:13px;font-weight:700;padding:2px 9px;border-radius:4px;background:var(--blue);color:var(--on)}
+#card .own{background:var(--red)}
+#card p{margin:8px 0}#card h3{font-size:14px;margin:12px 0 0;color:var(--mut);font-weight:500}#card h3+p{margin-top:0}
+#card .kim{color:var(--mut);font-size:14px;margin:0}
+#cub{height:4px;border-radius:2px;background:var(--line);margin:6px 48px 0 0}#cub i{display:block;height:100%;border-radius:2px;background:var(--red)}
+#nav{display:flex;gap:8px;position:sticky;bottom:-18px;margin:8px -18px -18px;padding:8px 18px 18px;background:var(--pan)}#nav button,#don{flex:1;height:44px;border:1px solid var(--line);border-radius:8px;background:none;font-weight:500;padding:0 14px}#nav #ile{background:var(--blue);color:var(--on);border-color:var(--blue)}#nav button:disabled{opacity:.4;cursor:default}#don{margin-bottom:10px}
+#x{position:absolute;right:8px;top:8px;width:44px;height:44px;border:0;background:none;font-size:26px;line-height:1}
+#lk{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}#lk button{border:1px solid var(--line);background:none;border-radius:6px;padding:7px 10px;font-size:14px;min-height:40px}
+@media(max-width:700px){#card{position:relative;right:0;top:0;width:auto;max-height:36vh;padding:12px 16px;border-width:1px 0 0;border-radius:0}.gorev #card{max-height:50vh}#nav{bottom:-12px;margin:4px -16px -12px;padding:8px 16px 12px}header p{font-size:13px}#card h2{font-size:24px}}
+</style>
+</div><section id="card" hidden aria-live="polite"></section>
+<style>
+#bar{border-top:1px solid var(--line);background:var(--pan);padding:10px 0 12px}
+#ctl{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;padding:0 16px}
+#lay{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+#lay button,#spin,#home,#kb{border:0;background:none;padding:0 14px;height:44px;font-weight:500;font-size:15px}
+#lay button+button{border-left:1px solid var(--line)}
+[aria-pressed=true]{background:var(--ink)!important;color:var(--bg)}
+#spin,#home,#kb{border:1px solid var(--line);border-radius:8px}
+#ctl label{display:flex;align-items:center;gap:10px;flex:1 1 190px;font-weight:500;font-size:15px;height:44px}
+#ex{flex:1;accent-color:var(--red);height:44px;min-width:90px}
+#chips{display:flex;gap:6px;overflow-x:auto;padding:10px 16px 2px;scrollbar-width:thin}
+#chips button{flex:none;border:1px solid var(--line);background:none;border-radius:6px;padding:0 12px;height:44px;font-size:14px}
+#chips .own{border-color:var(--red)}
+@media(max-width:700px){#lay{flex:1 1 100%}#lay button{flex:1;padding:0 4px}#ctl{gap:8px}#ctl label{flex:1 1 130px;gap:8px}#ex{min-width:50px}#spin,#home{padding:0 11px}}
+</style>
+<div id="bar"><div id="ctl"><div id="lay" role="group" aria-label="Katman"><button data-l="all" aria-pressed="true">Hepsi</button><button data-l="guc" aria-pressed="false">Güç</button><button data-l="bilgi" aria-pressed="false">Bilgi</button><button data-l="govde" aria-pressed="false">Mekanik</button></div>
+<label for="ex">Parçala <input id="ex" type="range" min="0" max="100" value="0"></label><button id="spin" aria-pressed="false">Pervaneler</button></div>
+<div id="chips" aria-label="Bütün parçalar"></div></div></div>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/build/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.147.0/examples/js/controls/OrbitControls.js"></script>
+<script src="veri.js"></script>
+<script src="model.js"></script>
+</body></html>

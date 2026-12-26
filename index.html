@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BAAL İHA Geliştirme Grubu – Sponsorluk</title>
+<meta name="description" content="Beşiktaş Atatürk Anadolu Lisesi BAAL İHA Geliştirme Grubu: TEKNOFEST 2027 Liseler Arası İHA Yarışması, Serbest Görev. Sponsorluk ve iş birliği.">
+<meta property="og:title" content="BAAL İHA Geliştirme Grubu">
+<meta property="og:description" content="Kendi tasarladığımız İHA ile TEKNOFEST 2027'ye hazırlanıyoruz. Destek kademeleri ve iletişim.">
+<meta property="og:image" content="https://baaliha.github.io/logo.png">
+<meta property="og:url" content="https://baaliha.github.io/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0A1240">
+<link rel="icon" type="image/png" href="gorsel/simge.png">
+<link rel="preload" href="fonts/kanit-latin-900-italic.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Kanit;src:url(fonts/kanit-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Kanit;src:url(fonts/kanit-latin-ext-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02CC,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:Kanit;src:url(fonts/kanit-latin-600-normal.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Kanit;src:url(fonts/kanit-latin-ext-600-normal.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02CC,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:Kanit;src:url(fonts/kanit-latin-900-italic.woff2) format("woff2");font-weight:900;font-style:italic;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Kanit;src:url(fonts/kanit-latin-ext-900-italic.woff2) format("woff2");font-weight:900;font-style:italic;font-display:swap;unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02CC,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+:root{--gece:#0A1240;--lacivert:#1E3A8A;--mavi:#2F5FF0;--bordo:#6B1A1A;--kizil:#D8372F;--gunes:#FFB14A;--gun:#DCE7FF;
+--kenar:clamp(20px,5vw,72px);--ara:clamp(80px,10vw,150px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--gece);color:#fff;font:400 1.125rem/1.6 Kanit,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}
+ul,ol{list-style:none}
+img,svg,video{display:block;max-width:100%}
+img{height:auto}
+a{color:inherit;text-underline-offset:.22em}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--gunes);outline-offset:4px}
+h1,h2,.dev{font-family:Kanit,sans-serif;font-weight:900;font-style:italic;line-height:.98;letter-spacing:-.015em}
+h2{font-size:clamp(2.5rem,6vw,5.25rem);text-wrap:balance}
+h3{font-size:1.3rem;line-height:1.3;font-weight:600}
+strong{font-weight:600}
+.tek{white-space:nowrap}
+.ic{max-width:1360px;margin-inline:auto;padding-inline:var(--kenar)}
+.pay{padding-block:var(--ara)}
+.ad{font-weight:600;font-size:1.2rem;color:var(--gunes);margin-bottom:.6rem}
+.metin{max-width:60ch}
+.metin>*+*{margin-top:1em}
+.kucuk{font-size:1rem;line-height:1.5;opacity:.82}
+.dugme{display:inline-block;background:var(--gunes);color:var(--gece);font-weight:600;font-size:1.2rem;text-decoration:none;padding:13px 30px;transform:skewX(-10deg);transition:background .15s}
+.dugme span{display:block;transform:skewX(10deg)}
+.dugme:hover{background:#fff}
+
+/* Üst menü: açılışta büyük logo, kaydırınca ince şerit */
+.menu{position:fixed;inset:0 0 auto;z-index:20;transition:background .25s}
+.menu .ic{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;padding-top:18px;transition:padding .25s}
+.logo img{width:124px;border-radius:50%;box-shadow:0 0 0 3px #fff;transition:width .25s}
+.bag{display:flex;gap:clamp(10px,2.4vw,34px);height:56px}
+.bag a{display:flex;align-items:center;font-weight:600;text-decoration:none;white-space:nowrap;border-block:4px solid transparent}
+.bag a:hover{color:var(--gunes)}
+.bag a[aria-current]{color:var(--gunes);border-bottom-color:var(--gunes)}
+.menu.ince{background:var(--gece)}
+.menu.ince .ic{padding-top:0;align-items:center}
+.menu.ince .logo img{width:50px}
+
+/* Gün batımı göğü: açılış ve kapanış */
+.gok{position:relative;overflow:hidden;background:linear-gradient(#0A1240 0%,#18307E 34%,#57286A 62%,#B7323F 78%,#F0703C 90%,#FFB14A 100%)}
+.kopru{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:clamp(110px,21vh,220px);max-width:none}
+.acilis{min-height:max(100svh,660px);display:flex}
+.acilis .ic{width:100%;position:relative;padding-top:44px;padding-bottom:clamp(150px,25vh,260px)}
+.yarisma{font-weight:600;font-size:1.15rem;margin:0 0 0 148px;min-height:72px;max-width:24ch;line-height:1.35}
+.acilis h1{margin-top:.06em;font-size:clamp(4.6rem,19vw,19rem);line-height:.86;margin-left:-.03em}
+.acilis h1 span{display:block;white-space:nowrap}
+.acilis h1 .alt{font-size:.36em;line-height:1;margin-top:.14em;margin-left:.08em;color:var(--gunes)}
+.ozet{font-size:1.3rem;line-height:1.45;max-width:31ch;margin-top:1.4rem}
+.gec{display:flex;flex-wrap:wrap;align-items:center;gap:14px 30px;margin-top:1.6rem}
+.gec a:not(.dugme){font-weight:600;padding:10px 0}
+.okul{margin-top:1.1rem}
+.ucus{position:absolute;right:-3vw;bottom:clamp(90px,14vh,150px);width:min(64%,980px);pointer-events:none;will-change:transform;transition:transform .5s cubic-bezier(.2,.7,.3,1)}
+.ucus img{width:100%;animation:suzul 6s ease-in-out infinite;filter:drop-shadow(0 26px 30px rgba(10,18,64,.45))}
+@keyframes suzul{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-16px) rotate(-1.4deg)}}
+
+.sayilar{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:32px;padding-block:clamp(40px,5vw,72px) 0}
+.sayilar div{display:flex;flex-direction:column-reverse;justify-content:flex-end}
+.sayilar dd{white-space:nowrap;font:italic 900 clamp(2.2rem,4.4vw,4rem)/1.05 Kanit,sans-serif}
+.sayilar div:nth-child(even) dd{color:var(--gunes)}
+
+.video .ic{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,360px);gap:48px clamp(48px,10vw,170px);align-items:center}
+.video h2{font-size:clamp(3rem,8vw,7.25rem);line-height:.92;margin-bottom:1.6rem}
+.cerceve{position:relative}
+.cerceve::before,.cerceve::after{content:"";position:absolute;inset:-60vh auto -60vh 8%;width:46%;background:var(--lacivert);transform:rotate(14deg)}
+.cerceve::after{left:62%;width:20%;background:var(--kizil)}
+.cerceve video{position:relative;z-index:1;width:100%;height:auto;aspect-ratio:9/16;background:#0A1240;transform:rotate(-3deg);box-shadow:0 30px 60px rgba(5,9,36,.55);transition:transform .35s}
+.cerceve:focus-within video,.cerceve:hover video{transform:none}
+.video{overflow:hidden}
+.video .ic>div:first-child{position:relative;z-index:2}
+
+.biz{background:#fff;color:var(--gece);position:relative;z-index:1}
+.biz h2{font-size:clamp(2.7rem,7.4vw,6.75rem);line-height:.95}
+.biz h2 span{display:block;color:var(--mavi)}
+.biz .ad{color:var(--kizil)}
+.biz .alt{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px clamp(40px,7vw,110px);margin-top:clamp(36px,5vw,72px);font-size:1.25rem;line-height:1.55}
+.birim li{font-weight:600;font-size:1.35rem;color:#fff;padding:12px 26px;width:fit-content;transform:skewX(-10deg);margin-bottom:8px}
+.birim li span{display:block;transform:skewX(10deg)}
+.birim li:nth-child(1){background:var(--lacivert)}
+.birim li:nth-child(2){background:var(--mavi);margin-left:26px}
+.birim li:nth-child(3){background:var(--kizil);margin-left:52px}
+.birim li:nth-child(4){background:var(--bordo);margin-left:78px}
+
+/* Görev alanı */
+.gorev{background:radial-gradient(90% 70% at 70% 55%,#24469F,transparent),var(--gece);overflow:hidden}
+.gorev .ic{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:32px clamp(24px,3vw,56px);align-items:center}
+.gorev h2{margin-bottom:1.2rem;font-size:clamp(2.6rem,5.2vw,4.75rem)}
+.sorular{margin-top:1.6rem}
+.sorular button{display:block;width:100%;text-align:left;background:rgba(255,255,255,.1);border:0;padding:13px 24px;font-weight:600;font-size:1.2rem;margin-top:8px;transform:skewX(-6deg);transition:background .15s}
+.sorular button span{display:block;transform:skewX(6deg)}
+.sorular button:hover{background:rgba(255,255,255,.2)}
+.sorular button[aria-pressed=true]{background:var(--gunes);color:var(--gece)}
+.cevap{margin-top:1.4rem;min-height:7.4rem}
+.cevap b{display:block;font:italic 900 4.2rem/1 Kanit,sans-serif;color:#7CF0A8}
+.cevap.yok b{color:#FF8478}
+.arena{position:relative;perspective:1300px;padding:15% 4% 4%}
+.saha{--h:clamp(30px,4.6vw,66px);display:grid;grid-template-columns:28px repeat(4,minmax(0,1fr));align-items:center;transform:rotateX(52deg) rotateZ(-24deg) scale(.86);transform-style:preserve-3d;font-weight:600;font-size:1.3rem}
+.sut{text-align:center;padding-bottom:6px}
+.yer{aspect-ratio:1;border:2px solid rgba(255,255,255,.55);margin:0 -2px -2px 0;background:rgba(47,95,240,.28);display:grid;place-items:center;transform-style:preserve-3d;transition:background .4s;position:relative}
+.yer.bulundu{background:var(--gunes)}
+.kutu{width:64%;aspect-ratio:1;position:relative;transform-style:preserve-3d}
+.kutu i{position:absolute;font-style:normal;backface-visibility:hidden}
+.ust{inset:0;transform:translateZ(var(--h));background:linear-gradient(90deg,transparent 42%,#F0D3A4 0 58%,transparent 0) #DDB071;display:grid;place-items:center}
+.ust svg{width:72%}
+.on{left:0;right:0;top:100%;height:var(--h);background:#C08D4E;transform-origin:top;transform:translateZ(var(--h)) rotateX(-90deg);display:grid;place-items:center;color:#2B1D0A;font-size:clamp(.8rem,1.55vw,1.3rem);line-height:1}
+.sag{left:100%;top:0;bottom:0;width:var(--h);background:#A67539;transform-origin:left;transform:translateZ(var(--h)) rotateY(90deg)}
+.yer.sorulan::after{content:"?";position:absolute;inset:14%;border:4px dashed #FF8478;color:#FF8478;display:grid;place-items:center;font:italic 900 3rem/1 Kanit,sans-serif}
+.pilot{position:absolute;left:0;top:0;width:27%;pointer-events:none;transition:transform 1.1s cubic-bezier(.45,0,.15,1)}
+.pilot img{position:relative;animation:suzul 3.4s ease-in-out infinite}
+.isik{position:absolute;left:50%;top:62%;width:78%;height:var(--boy,120px);transform:translateX(-50%);clip-path:polygon(44% 0,56% 0,100% 100%,0 100%);background:linear-gradient(rgba(255,214,140,.85),rgba(255,177,74,.12))}
+
+/* Kaydırdıkça parçalarına ayrılan model */
+.model{background:linear-gradient(var(--mavi),#1B3FB4);height:300vh;position:relative}
+.sabit{position:sticky;top:0;height:100svh;min-height:560px;overflow:hidden;display:flex;align-items:center}
+.sabit .ic{width:100%;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,8fr);gap:24px;align-items:center}
+.model h2{margin-bottom:1.2rem;font-size:clamp(2.2rem,4.9vw,4.6rem)}
+.model .dugme{margin:1.7rem 0 1.1rem}
+.model canvas{display:block;width:100%;height:min(88svh,820px);object-fit:contain}
+
+.parca{background:var(--gece)}
+.parca .ust-yazi{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px 64px;align-items:end;margin-bottom:clamp(90px,10vw,150px)}
+.gruplar{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(96px,10vw,150px) 20px}
+.grup{padding:0 clamp(22px,2.8vw,42px) clamp(28px,3vw,44px)}
+.g1,.g4{grid-column:span 7}.g2,.g3{grid-column:span 5}
+.g1{background:var(--mavi)}.g2{background:var(--bordo)}.g3{background:var(--gunes);color:var(--gece)}.g4{background:var(--lacivert)}
+.gor{height:clamp(170px,19vw,260px);margin-top:clamp(-120px,-8vw,-64px);display:flex;align-items:center;justify-content:center;gap:4%}
+.gor img{max-height:100%;width:auto;max-width:56%;object-fit:contain;filter:drop-shadow(0 18px 18px rgba(5,9,36,.4));transition:transform .4s cubic-bezier(.2,.7,.3,1)}
+.grup:hover .gor img:first-child{transform:translateY(-10px) rotate(-3deg)}
+.grup:hover .gor img:last-child{transform:translateY(-10px) rotate(3deg)}
+.g1 .gor img:last-child{max-width:28%}
+.g2 .gor img{max-width:48%}
+.g3 .gor img:last-child{max-width:26%}
+.g4 .gor img{max-width:80%}
+.grup h3{font:italic 900 clamp(2rem,3.4vw,3rem)/1 Kanit,sans-serif;margin:1.2rem 0 1.4rem}
+.grup dl{display:grid;gap:18px 36px}
+.g1 dl,.g4 dl{grid-template-columns:1fr 1fr}
+.grup dt{font-weight:600;font-size:1.2rem;line-height:1.3}
+.grup dd{font-size:1.0625rem;line-height:1.45;margin-top:.15rem;opacity:.92}
+.hazir{margin-top:clamp(40px,5vw,72px);max-width:86ch;font-size:1.15rem}
+.hazir strong{color:var(--gunes)}
+
+.motor{background:radial-gradient(60% 60% at 74% 42%,#E5483A,transparent 75%),linear-gradient(#A3231F,var(--bordo));overflow:clip}
+.motor h2{font-size:clamp(3.1rem,11.4vw,11.25rem);line-height:.88;margin-left:-.02em}
+.motor .iki-sutun{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px clamp(32px,6vw,96px);margin-top:clamp(32px,4vw,64px);align-items:start}
+.motor-svg{width:min(100%,560px);height:auto;margin:-2vw auto 28px;overflow:visible;filter:drop-shadow(0 24px 40px rgba(40,4,8,.5))}
+.motor-svg>g{transition:opacity .35s}
+.m-govde{transform-origin:200px 200px;transform-box:view-box}
+.m-pervane{opacity:0}
+.m-pervane>g{transform-origin:200px 200px;transform:rotate(38deg) scale(1.12)}
+[data-adim="1"] .m-govde,[data-adim="1"] .m-stator{opacity:.3}
+[data-adim="2"] .m-sargi,[data-adim="2"] .m-stator{opacity:.3}
+[data-adim="3"] .m-govde,[data-adim="4"] .m-govde{animation:don 5s linear infinite}
+[data-adim="4"] .m-pervane{opacity:.95}
+[data-adim="4"] .m-pervane>g{animation:pdon 1.6s linear infinite}
+@keyframes don{to{transform:rotate(360deg)}}
+@keyframes pdon{from{transform:rotate(38deg) scale(1.12)}to{transform:rotate(398deg) scale(1.12)}}
+.kaynak{margin-top:2.5rem}
+details{border-bottom:2px solid currentColor}
+summary{list-style:none;cursor:pointer;display:flex;gap:14px;align-items:baseline;padding:14px 0;font-weight:600;font-size:1.25rem;line-height:1.3}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";margin-left:auto;font-size:1.9rem;line-height:.8}
+details[open] summary::after{content:"−"}
+details p{padding:0 40px 20px 0}
+.motor details{border-color:rgba(255,255,255,.4)}
+.motor summary span{color:var(--gunes);white-space:nowrap}
+.motor details~.kucuk{margin-top:1.25rem}
+
+/* Yol haritası: tırmanan rota */
+.yol{background:linear-gradient(#BFD3FF,#F1F5FF);color:var(--gece);overflow:hidden}
+.rota{position:relative;margin-top:-1rem}
+.rota svg{position:absolute;left:0;top:0;width:100%;height:290px;overflow:visible}
+.rota ol{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));position:relative}
+.rota li{padding:34px 16px 0 0;position:relative;margin-top:var(--y)}
+.rota li::before{content:"";position:absolute;left:0;top:-11px;width:22px;height:22px;border-radius:50%;background:#fff;border:5px solid var(--lacivert)}
+.rota .bitti::before{background:var(--lacivert)}
+.rota .simdi::before{background:var(--kizil);border-color:#fff;box-shadow:0 0 0 5px var(--kizil)}
+.rota h3{font:italic 900 clamp(1.45rem,2vw,1.9rem)/1.05 Kanit,sans-serif;margin-bottom:.4rem}
+.rota li p{font-size:1.0625rem;line-height:1.4}
+.rota strong{display:inline-block;background:var(--kizil);color:#fff;padding:3px 14px;margin-top:.6rem;transform:skewX(-10deg)}
+.rota .simdi img{position:absolute;width:200px;max-width:none;left:-86px;top:-118px}
+.iki{display:grid;grid-template-columns:1fr 1fr;gap:32px clamp(32px,6vw,96px);margin-top:clamp(48px,6vw,84px)}
+.iki h3{font:italic 900 2rem/1.1 Kanit,sans-serif;margin-bottom:.4rem}
+
+.ihtiyac{background:var(--gunes);color:var(--gece)}
+.ihtiyac .ic{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px clamp(32px,6vw,96px);align-items:start}
+.ihtiyac .dev{grid-column:1/-1;font-size:clamp(4rem,17.6vw,17.5rem);line-height:.86;white-space:nowrap;margin:-.02em 0 .02em -.03em;color:var(--bordo)}
+.ihtiyac h2{grid-column:1/-1;margin-bottom:-20px;font-size:clamp(2.2rem,4.4vw,3.75rem)}
+.ihtiyac .kucuk{margin-top:1em}
+.ihtiyac .ozet2{font-size:1.35rem;line-height:1.45;max-width:34ch}
+.ihtiyac details:first-child summary{padding-top:0}
+
+.kademe h2{margin-bottom:1.2rem}
+.basamak{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:end;margin-top:3rem}
+.basamak article{padding:32px clamp(20px,2.6vw,40px) 40px}
+.basamak .k1{background:var(--lacivert);min-height:33rem}
+.basamak .k2{background:var(--mavi);min-height:40rem}
+.basamak .k3{background:var(--gunes);color:var(--gece);min-height:49rem}
+.basamak h3{white-space:nowrap;font:italic 900 clamp(1.9rem,2.95vw,2.9rem)/1 Kanit,sans-serif;margin:.25rem 0 .7rem}
+.basamak .no,.basamak .kisa{font-weight:600}
+.basamak .hak{margin:1.5rem 0 .5rem}
+.basamak ul{line-height:1.4}
+.basamak li{border-top:2px solid rgba(255,255,255,.3);padding:.75rem 0}
+.basamak .k3 li{border-color:rgba(10,18,64,.28)}
+.kademe .kucuk{margin-top:1.4rem;max-width:84ch}
+
+.surec{background:#fff;color:var(--gece)}
+.surec ol{display:grid;grid-template-columns:1fr 1fr 1.35fr;gap:32px clamp(28px,4vw,64px);margin-top:2.2rem}
+.surec h3{font:italic 900 1.9rem/1.1 Kanit,sans-serif;color:var(--mavi);margin-bottom:.6rem}
+
+.iletisim .ic{position:relative;padding-top:var(--ara);padding-bottom:clamp(190px,32vh,330px)}
+.iletisim h2{font-size:clamp(3rem,10.4vw,10.25rem);line-height:.9;position:relative;z-index:1}
+.kisiler{display:flex;flex-wrap:wrap;gap:28px clamp(40px,7vw,110px);margin:2.5rem 0 2.25rem}
+.kisiler h3{font:italic 900 2.1rem/1.15 Kanit,sans-serif}
+.kisiler a{font-size:1.25rem}
+.kisiler h3 a{font-size:inherit}
+.iletisim .ucus{width:min(40%,560px);bottom:clamp(120px,20vh,220px);right:0}
+
+@media(max-width:900px){
+h2,.biz h2,.iletisim h2{font-size:min(10.4vw,4.5rem)}
+.acilis .ic{padding-bottom:clamp(330px,88vw,640px)}
+.acilis h1{font-size:20.4vw}
+.menu .ic{padding-inline:14px;padding-top:10px}
+.logo img{width:76px}
+.menu.ince .logo img{width:38px}
+.bag{height:50px;font-size:clamp(.8rem,3.7vw,1.1rem)}
+.acilis .ic{padding-top:66px}
+.yarisma{margin-left:80px;min-height:50px;font-size:1rem}
+.sabit{padding-top:50px}
+.ucus{width:112%;right:-8%;bottom:clamp(60px,11vh,110px)}
+.kopru{height:clamp(80px,14vh,150px)}
+.sayilar{grid-template-columns:1.25fr 1fr;gap:28px 16px}
+.sayilar dd{font-size:clamp(1.3rem,6.7vw,3rem)}
+.gorev h2,.model h2{font-size:min(10.4vw,4.5rem)}
+.motor h2,.video h2{font-size:min(12.4vw,6rem)}
+.biz .alt,.gorev .ic,.sabit .ic,.parca .ust-yazi,.motor .iki-sutun,.ihtiyac .ic,.iki,.surec ol,.basamak{grid-template-columns:minmax(0,1fr)}
+.g1,.g2,.g3,.g4{grid-column:1/-1}
+.gruplar{row-gap:92px}
+.arena{padding:26% 0 6%;margin-inline:-6px}
+.saha{--h:9vw}
+.pilot{width:36%}
+.on{font-size:3vw}
+.model canvas{height:44svh}
+.sabit .ic{align-content:center;gap:8px}
+.sabit h2{margin-bottom:.7rem}
+.model .dugme{margin:1rem 0 .6rem}
+.basamak article{min-height:0!important}
+.rota{margin-top:2.6rem}
+.rota svg{display:none}
+.rota ol{grid-template-columns:minmax(0,1fr);margin-left:10px}
+.rota li{margin-top:0;padding:0 0 32px 34px;border-left:5px solid var(--lacivert)}
+.rota li.bitti~li{border-left-style:dashed}
+.rota li:last-child{border-color:transparent}
+.rota li::before{left:-14px;top:2px}
+.rota .simdi img{left:auto;right:-14px;top:-52px;width:140px}
+.iletisim .ic{padding-bottom:clamp(330px,80vw,560px)}
+.iletisim .ucus{width:88%;right:-4%;bottom:clamp(80px,13vh,130px)}
+}
+@media(max-width:620px){
+.video .ic{grid-template-columns:minmax(0,1fr)}
+.cerceve{max-width:300px;margin-inline:auto}
+.cerceve::before,.cerceve::after{top:-9%;bottom:-60vh}
+.g1 dl,.g4 dl{grid-template-columns:minmax(0,1fr)}
+.birim li{font-size:1.1rem;padding:10px 20px}
+.birim li:nth-child(2){margin-left:10px}.birim li:nth-child(3){margin-left:20px}.birim li:nth-child(4){margin-left:30px}
+.ihtiyac .dev{font-size:15.2vw}
+}
+/* Şu ana kadar yaptıklarımız */
+.yapilan{background:var(--gun);color:var(--gece)}
+.yapilan .ad{color:var(--bordo)}
+.isler{columns:2;column-gap:clamp(28px,4vw,64px);margin:clamp(32px,4vw,56px) 0 1.5rem}
+.isler article{break-inside:avoid;margin-bottom:clamp(28px,3.4vw,48px);border-top:6px solid var(--gece)}
+.isler article>img,.isler article>video{display:block;width:100%;height:auto;max-height:620px;object-fit:contain;background:var(--gece)}
+.isler article>div{padding-top:1.1rem}
+.isler h3{font:italic 900 clamp(1.7rem,2.6vw,2.4rem)/1.05 Kanit,sans-serif;margin-bottom:.6rem}
+.isler a{display:inline-block;font-weight:600;padding:.5rem 0}
+.ihtiyac .dev{font-size:min(15.2vw,15.5rem)}
+.kisiler{flex-direction:column}
+.kisiler .eposta{font-size:clamp(1.25rem,5.6vw,2.1rem);overflow-wrap:anywhere}
+@media(max-width:760px){.isler{columns:1}}
+
+/* Kendini test et */
+@media(max-width:1100px){.bag .genis{display:none}}
+.test{background:var(--gunes);color:var(--gece);overflow:hidden}
+.test .ic{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px clamp(32px,6vw,96px);align-items:center}
+.test .ad{color:var(--bordo)}
+.test h2{margin-bottom:1.2rem}
+.test .dugme{background:var(--gece);color:#fff;margin:1.6rem 0 1rem}
+.test .dugme:hover{background:var(--mavi)}
+.ekran{position:relative;aspect-ratio:1.12}
+.ekran img{position:absolute;width:66%;box-shadow:0 22px 44px rgba(10,18,64,.4);transition:transform .35s}
+.ekran img:nth-child(1){left:0;top:0;transform:rotate(-4deg)}
+.ekran img:nth-child(2){right:0;top:26%;transform:rotate(3deg)}
+.ekran img:nth-child(3){left:7%;bottom:0;transform:rotate(-2deg)}
+.test .ic:hover .ekran img{transform:none}
+@media(max-width:900px){.test .ic{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}.model{height:auto}.sabit{position:static}}
+</style>
+</head>
+<body>
+
+<nav class="menu" aria-label="Ana menü"><div class="ic">
+<a class="logo" href="#ust" aria-label="Sayfanın başına dön"><img src="gorsel/logo.webp" width="360" height="360" alt="BAAL İHA Geliştirme Grubu logosu"></a>
+<div class="bag"><a href="#gorev">Görev</a><a href="#model">3D Model</a><a class="genis" href="#yapilanlar">Yaptıklarımız</a><a class="genis" href="#test">Kendini Test Et</a><a href="#motor">Motor</a><a href="#kademeler">Destek</a><a href="#iletisim">İletişim</a></div>
+</div></nav>
+
+<header id="ust" class="acilis gok">
+<svg class="kopru" viewBox="0 0 1600 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g fill="none" stroke="#0A1240"><path stroke-width="1.6" d="M492 36V150M514 50V150M536 64V150M558 76V150M580 87V150M602 97V150M624 107V150M646 115V150M668 122V150M690 128V150M712 132V150M734 136V150M756 139V150M778 140V150M800 141V150M822 140V150M844 139V150M866 136V150M888 132V150M910 128V150M932 122V150M954 115V150M976 107V150M998 97V150M1020 87V150M1042 76V150M1064 64V150M1086 50V150M1108 36V150"/><path stroke-width="4" d="M250 158L470 20Q800 262 1130 20L1350 158"/><path stroke-width="8" d="M0 152H1600"/></g><path fill="#0A1240" d="M460 10h8v200h-8zM474 10h8v200h-8zM460 40h22v7h-22zM460 92h22v7h-22zM1118 10h8v200h-8zM1132 10h8v200h-8zM1118 40h22v7h-22zM1118 92h22v7h-22zM0 220V118Q70 92 150 112T300 134Q390 140 455 178Q800 196 1145 178Q1210 136 1310 128T1470 104Q1540 96 1600 120V220Z"/></svg>
+<div class="ic">
+<p class="yarisma">TEKNOFEST 2027, Liseler Arası İHA, Serbest Görev</p>
+<h1><span>BAAL İHA</span> <span class="alt">Geliştirme Grubu</span></h1>
+<p class="ozet">Görev yazılımını, görüntü işleme sistemini ve gövdesini kendimiz geliştirdiğimiz bir İHA ile TEKNOFEST 2027'ye hazırlanıyoruz.</p>
+<nav class="gec" aria-label="Sayfa içi"><a class="dugme" href="#kademeler"><span>Destek kademeleri</span></a><a href="#motor">Motor projemiz</a><a href="#iletisim">İletişime geçin</a></nav>
+<p class="okul">Beşiktaş Atatürk Anadolu Lisesi, İstanbul</p>
+<div class="ucus" data-derinlik="1"><img src="gorsel/ucus.webp" width="1500" height="654" alt="Havada uçan beyaz gövdeli, dört motorlu Mavi Ufuk-1 İHA'sının tasarım modeli" fetchpriority="high"></div>
+</div>
+</header>
+
+<main>
+<dl class="ic sayilar">
+<div><dt>Kuruluş tarihimiz</dt><dd>20 Kasım 2026</dd></div>
+<div><dt>Büyümeye devam eden ekip</dt><dd>20+ kişi</dd></div>
+<div><dt>Döner kanat İHA</dt><dd>4 motor</dd></div>
+<div><dt>Kendimiz geliştiriyoruz</dt><dd>12 parça</dd></div>
+</dl>
+
+<section id="video" class="video pay"><div class="ic">
+<div>
+<p class="ad">Tanıtım videosu</p>
+<h2>Hazırını alabilirdik. Biz yapmayı seçtik.</h2>
+<p>Ne geliştirdiğimizi ve sıradaki hedefimizi 40 saniyede izleyin.</p>
+<p class="kucuk">Videodaki sahneler temsilî çizimlerdir. Video müzikli.</p>
+</div>
+<div class="cerceve"><video src="tanitim.mp4" poster="tanitim.jpg" controls playsinline preload="none" width="720" height="1280" aria-label="BAAL İHA tanıtım videosu"></video></div>
+</div></section>
+
+<section class="biz pay"><div class="ic">
+<p class="ad">Biz kimiz</p>
+<h2>Hazır set birleştirmiyoruz. <span>Tasarlıyor, yazıyor, üretiyoruz.</span></h2>
+<div class="alt">
+<div class="metin">
+<p>BAAL İHA Geliştirme Grubu, Beşiktaş Atatürk Anadolu Lisesi'nde 20 Kasım 2026'da kuruldu. İnsansız hava aracı teknolojilerini yazılımından donanımına kadar kendi imkânlarımızla geliştiriyoruz.</p>
+<p>Amacımız, savunma sanayiinin ihtiyaç duyduğu mühendislik becerilerini lise sıralarında, gerçek bir araç üzerinde çalışarak kazanmak.</p>
+</div>
+<ul class="birim"><li><span>Yazılım &amp; Görüntü İşleme</span></li><li><span>Gömülü Sistemler &amp; Elektronik</span></li><li><span>Mekanik &amp; Şase</span></li><li><span>Sponsorluk &amp; Tanıtım</span></li></ul>
+</div>
+</div></section>
+
+<section id="gorev" class="gorev pay"><div class="ic">
+<div>
+<p class="ad">Görevimiz</p>
+<h2>Jüri sorar, İHA bulur.</h2>
+<p>Jürinin belirlediği alanda uçan İHA'mız, kutular üzerindeki ArUco kodlarını ve yazıları görüntü işleme ile okur ve sorulan kutunun nerede olduğunu bildirir. Önceliğimiz: hızlı ve yüksek doğruluklu tespit.</p>
+<div class="sorular"><p>Bir soru seçin:</p>
+<button type="button" aria-pressed="true"><span>“P101 kutusu A-1’de mi?”</span></button>
+<button type="button" aria-pressed="false"><span>“K220 kutusu B-3’te mi?”</span></button>
+<button type="button" aria-pressed="false"><span>“M415 kutusu nerede?”</span></button></div>
+<div class="cevap" aria-live="polite"><b>Evet</b><span>P101 kutusu A-1 konumunda tespit edildi.</span></div>
+</div>
+<div>
+<div class="arena"><div class="saha"><span></span><span class="sut">1</span><span class="sut">2</span><span class="sut">3</span><span class="sut">4</span><span class="sat">A</span><div class="yer" data-yer="A-1"><div class="kutu"><i class="yan sag"></i><i class="yan on">P101</i><i class="ust"><svg viewBox="-.7 -.7 7.4 7.4" aria-hidden="true"><rect x="-.7" y="-.7" width="7.4" height="7.4" fill="#fff"/><rect width="6" height="6" fill="#141414"/><g fill="#fff"><rect x="2" y="2" width="1.02" height="1.02"/><rect x="3" y="2" width="1.02" height="1.02"/><rect x="1" y="3" width="1.02" height="1.02"/><rect x="2" y="3" width="1.02" height="1.02"/><rect x="3" y="3" width="1.02" height="1.02"/><rect x="4" y="3" width="1.02" height="1.02"/><rect x="1" y="4" width="1.02" height="1.02"/><rect x="3" y="4" width="1.02" height="1.02"/><rect x="4" y="4" width="1.02" height="1.02"/></g></svg></i></div></div><div class="yer" data-yer="A-2"></div><div class="yer" data-yer="A-3"><div class="kutu"><i class="yan sag"></i><i class="yan on">T308</i><i class="ust"><svg viewBox="-.7 -.7 7.4 7.4" aria-hidden="true"><rect x="-.7" y="-.7" width="7.4" height="7.4" fill="#fff"/><rect width="6" height="6" fill="#141414"/><g fill="#fff"><rect x="2" y="1" width="1.02" height="1.02"/><rect x="1" y="2" width="1.02" height="1.02"/><rect x="2" y="2" width="1.02" height="1.02"/><rect x="3" y="2" width="1.02" height="1.02"/><rect x="4" y="2" width="1.02" height="1.02"/><rect x="1" y="3" width="1.02" height="1.02"/><rect x="2" y="3" width="1.02" height="1.02"/><rect x="3" y="3" width="1.02" height="1.02"/><rect x="1" y="4" width="1.02" height="1.02"/><rect x="4" y="4" width="1.02" height="1.02"/></g></svg></i></div></div><div class="yer" data-yer="A-4"></div><span class="sat">B</span><div class="yer" data-yer="B-1"><div class="kutu"><i class="yan sag"></i><i class="yan on">R112</i><i class="ust"><svg viewBox="-.7 -.7 7.4 7.4" aria-hidden="true"><rect x="-.7" y="-.7" width="7.4" height="7.4" fill="#fff"/><rect width="6" height="6" fill="#141414"/><g fill="#fff"><rect x="3" y="1" width="1.02" height="1.02"/><rect x="4" y="1" width="1.02" height="1.02"/><rect x="1" y="2" width="1.02" height="1.02"/><rect x="2" y="3" width="1.02" height="1.02"/><rect x="4" y="3" width="1.02" height="1.02"/><rect x="1" y="4" width="1.02" height="1.02"/><rect x="3" y="4" width="1.02" height="1.02"/></g></svg></i></div></div><div class="yer" data-yer="B-2"></div><div class="yer" data-yer="B-3"></div><div class="yer" data-yer="B-4"><div class="kutu"><i class="yan sag"></i><i class="yan on">M415</i><i class="ust"><svg viewBox="-.7 -.7 7.4 7.4" aria-hidden="true"><rect x="-.7" y="-.7" width="7.4" height="7.4" fill="#fff"/><rect width="6" height="6" fill="#141414"/><g fill="#fff"><rect x="1" y="1" width="1.02" height="1.02"/><rect x="3" y="1" width="1.02" height="1.02"/><rect x="1" y="2" width="1.02" height="1.02"/><rect x="2" y="2" width="1.02" height="1.02"/><rect x="3" y="2" width="1.02" height="1.02"/><rect x="4" y="2" width="1.02" height="1.02"/><rect x="3" y="3" width="1.02" height="1.02"/><rect x="4" y="3" width="1.02" height="1.02"/><rect x="2" y="4" width="1.02" height="1.02"/></g></svg></i></div></div><span class="sat">C</span><div class="yer" data-yer="C-1"></div><div class="yer" data-yer="C-2"><div class="kutu"><i class="yan sag"></i><i class="yan on">K220</i><i class="ust"><svg viewBox="-.7 -.7 7.4 7.4" aria-hidden="true"><rect x="-.7" y="-.7" width="7.4" height="7.4" fill="#fff"/><rect width="6" height="6" fill="#141414"/><g fill="#fff"><rect x="1" y="1" width="1.02" height="1.02"/><rect x="2" y="1" width="1.02" height="1.02"/><rect x="2" y="2" width="1.02" height="1.02"/><rect x="3" y="2" width="1.02" height="1.02"/><rect x="2" y="3" width="1.02" height="1.02"/><rect x="4" y="3" width="1.02" height="1.02"/><rect x="4" y="4" width="1.02" height="1.02"/></g></svg></i></div></div><div class="yer" data-yer="C-3"></div><div class="yer" data-yer="C-4"><div class="kutu"><i class="yan sag"></i><i class="yan on">S501</i><i class="ust"><svg viewBox="-.7 -.7 7.4 7.4" aria-hidden="true"><rect x="-.7" y="-.7" width="7.4" height="7.4" fill="#fff"/><rect width="6" height="6" fill="#141414"/><g fill="#fff"><rect x="1" y="1" width="1.02" height="1.02"/><rect x="2" y="1" width="1.02" height="1.02"/><rect x="3" y="1" width="1.02" height="1.02"/><rect x="1" y="2" width="1.02" height="1.02"/><rect x="2" y="2" width="1.02" height="1.02"/><rect x="4" y="2" width="1.02" height="1.02"/><rect x="1" y="3" width="1.02" height="1.02"/><rect x="1" y="4" width="1.02" height="1.02"/><rect x="3" y="4" width="1.02" height="1.02"/><rect x="4" y="4" width="1.02" height="1.02"/></g></svg></i></div></div></div><div class="pilot" aria-hidden="true"><div class="isik"></div><img src="gorsel/ucus.webp" width="1500" height="654" alt=""></div></div>
+<p class="kucuk" style="margin-top:1rem">Örnek senaryo. Kutu kodları temsilîdir.</p>
+</div>
+</div></section>
+
+<section id="model" class="model"><div class="sabit"><div class="ic">
+<div>
+<p class="ad">3D model</p>
+<h2><span class="tek">Mavi Ufuk-1'in</span> içine bakın.</h2>
+<p>Bir kutu bulma görevini adım adım izleyin. Sonra modeli döndürün, kabuğu kaldırın, bir parçaya dokunup ne işe yaradığını okuyun.</p>
+<a class="dugme" href="model.html"><span>3D modeli aç</span></a>
+<p class="kucuk">Tasarım modelidir. İHA'mız yapım aşamasında.</p>
+</div>
+<canvas width="899" height="570" role="img" aria-label="Mavi Ufuk-1 modeli; sayfa kaydırıldıkça parçalarına ayrılır"></canvas>
+</div></div></section>
+
+<section id="yapilanlar" class="yapilan pay"><div class="ic">
+<p class="ad">Gerçek ilerleme</p>
+<h2>Şu ana kadar yaptıklarımız</h2>
+<div class="isler" id="isler"></div>
+<p class="kucuk">Buradaki görüntüler temsilî değil, kendi çalışmalarımızdır.</p>
+</div></section>
+<script src="yapilanlar.js"></script>
+<script>
+(function(){
+  var kok=document.getElementById('isler');
+  function el(t,c,y){var e=document.createElement(t);if(c)e.className=c;if(y)e.textContent=y;return e}
+  (window.YAPILANLAR||[]).forEach(function(i){
+    var a=el('article'),d=el('div');
+    if(i.medya){
+      var v=/\.(mp4|webm|mov)$/i.test(i.medya),m=el(v?'video':'img');
+      m.onerror=function(){m.remove();a.classList.remove('gorselli')};
+      if(v){m.controls=true;m.muted=true;m.playsInline=true;m.preload='metadata';m.setAttribute('aria-label',i.baslik)}else m.alt=i.baslik;
+      a.className='gorselli';m.src=i.medya;a.appendChild(m);
+    }
+    d.appendChild(el('p','ad',i.alan));d.appendChild(el('h3','',i.baslik));d.appendChild(el('p','',i.metin));
+    if(i.link){var l=el('a','',i.linkYazi||'İncele');l.href=i.link;d.appendChild(l)}
+    a.appendChild(d);kok.appendChild(a);
+  });
+  if(!kok.children.length)document.getElementById('yapilanlar').remove();
+})();
+</script>
+
+<section id="test" class="test pay"><div class="ic">
+<div>
+<p class="ad">Kendini test et</p>
+<h2>Biz böyle çalışıyoruz. Siz de deneyin.</h2>
+<p class="metin">Ekibimizin çalışma programını üç atölyeye dönüştürdük: mekanik, elektronik ve yazılım. Parça çizin, kart tasarlayın, kod yazın. Her atölyede 15 görev var.</p>
+<a class="dugme" href="test.html"><span>Atölyeleri aç</span></a>
+<p class="kucuk">Tarayıcıda çalışır, kurulum gerekmez. Bilgisayarda daha rahat.</p>
+</div>
+<div class="ekran"><img src="elektronik.webp" width="900" height="600" loading="lazy" alt="Devre Atölyesi'nde iki katlı bir kart"><img src="mekanik.webp" width="900" height="600" loading="lazy" alt="Tasarım Atölyesi'nde itki tezgâhının kolu"><img src="yazilim.webp" width="900" height="600" loading="lazy" alt="Kod Atölyesi'nde Python kodu ve ArUco işaretleri"></div>
+</div></section>
+
+<section class="parca pay"><div class="ic">
+<div class="ust-yazi"><div>
+<p class="ad">Kendi geliştirdiklerimiz</p>
+<h2>İHA'mızın 12 parçasını kendimiz tasarlıyoruz.</h2></div>
+<p class="metin">Görev tarafını kendimiz geliştiriyoruz. Uçuşun güvenliğini taşıyan parçaları ise sertifikalı, hazır ürünlerden seçiyoruz. Kendi yaptığımız her parça, hazır karşılığıyla yan yana test edilmeden İHA'ya takılmaz.</p>
+</div>
+<div class="gruplar"><section class="grup g1"><div class="gor"><img src="gorsel/fpga.webp" width="760" height="363" alt="" loading="lazy"><img src="gorsel/sensor.webp" width="460" height="564" alt="" loading="lazy"></div><h3>Görüntü &amp; FPGA</h3><dl><div><dt>FPGA tasarımı (Verilog)</dt><dd>Görüntü işleme donanımının mantığını Verilog ile kendimiz yazıyoruz.</dd></div><div><dt>Kendi kamera modülümüz</dt><dd>Çıplak kamera sensörünü FPGA’ya bağlayan kendi görüntüleme modülümüz.</dd></div><div><dt>Verilog ile veri okuma</dt><dd>Sensörden gelen görüntüyü doğrudan donanımda okuyup aktarıyoruz.</dd></div><div><dt>Donanımda eşikleme ve kenar bulma</dt><dd>ArUco tespitinin ilk adımları yazılım yerine donanımda.</dd></div></dl></section><section class="grup g2"><div class="gor"><img src="gorsel/kart.webp" width="760" height="608" alt="" loading="lazy"><img src="gorsel/guc.webp" width="752" height="544" alt="" loading="lazy"></div><h3>Elektronik</h3><dl><div><dt>Özel PCB tasarımı</dt><dd>Elektronik kartlarımızı KiCad’de kendimiz tasarlayıp bastırıyoruz.</dd></div><div><dt>Taşıyıcı kart</dt><dd>Görev bilgisayarı, uçuş kontrolcüsü ve FPGA’yı tek kartta birleştiriyor.</dd></div><div><dt>Akıllı güç dağıtım kartı</dt><dd>Akım ve gerilim ölçümü, şartnamedeki 2 saniyede güç kesme özelliği.</dd></div></dl></section><section class="grup g3"><div class="gor"><img src="gorsel/govde.webp" width="704" height="380" alt="" loading="lazy"><img src="gorsel/gimbal.webp" width="465" height="547" alt="" loading="lazy"></div><h3>Mekanik</h3><dl><div><dt>Özgün gövde</dt><dd>Kendi tasarımımıza göre ürettirdiğimiz şase ve aksamlar.</dd></div><div><dt>Kamera gimbali</dt><dd>Kamerayı uçuş sırasında sabit tutan kendi mekanizmamız.</dd></div><div><dt>İtki test tezgâhı</dt><dd>Motor ve pervane itkisini, akımını ölçen kendi test düzeneğimiz.</dd></div></dl></section><section class="grup g4"><div class="gor"><img src="gorsel/yer.webp" width="472" height="397" alt="" loading="lazy"></div><h3>Yazılım</h3><dl><div><dt>Görev ve yer istasyonu arayüzü</dt><dd>Görevi canlı izlediğimiz, sonuçları gösteren kendi arayüzümüz.</dd></div><div><dt>Uçuş kayıt ve analiz aracı</dt><dd>Uçuş kayıtlarını okuyup grafiğe döken kendi analiz yazılımımız.</dd></div></dl></section></div>
+<p class="hazir"><strong>Hazır aldıklarımız:</strong> uçuş kontrolcüsü, ESC, pervane, LiPo batarya ve şarj cihazı, kumanda ve telemetri telsizi, GPS. Motorlarımız da kendi geliştirdiğimiz motorlar testlerden geçene kadar hazır alınıyor. Bunlar İHA'yı havada güvenle tutan parçalar; yarışma raporunda hazır olarak beyan edilir.</p>
+</div></section>
+
+<section id="motor" class="motor pay"><div class="ic">
+<p class="ad">En büyük hedefimiz: kendi motorumuz</p>
+<h2>Tam bağımsızlık motorla başlar.</h2>
+<div class="iki-sutun">
+<div class="metin">
+<p>Biliyorsunuz ki savunma sanayiimizin en büyük dışa bağımlılığı motorlar. Millî Muharip Uçağımız KAAN bugün ABD yapımı F110 motorlarıyla uçuyor; yerli TF35000 motorunun KAAN'a entegrasyonu 2032 için hedefleniyor.</p>
+<p>Biz de bu yolculuğa kendi küçük adımımızla katılmak istiyoruz: sizin desteğinizle İHA'mızın elektrik motorlarını kendimiz geliştirmek, testlerden geçirmek ve İHA'mızda uçurmak.</p>
+<p><strong>Küçük bir elektrik motoru bir jet motoru değil. Ama sargıdan mıknatısa, ısınmadan verime kadar motor mühendisliğini burada öğreniyoruz. Hayalimiz, bu tecrübeyle yetişen ekip üyelerimizin bir gün KAAN'ın motorlarını yapan mühendisler arasında olması.</strong></p>
+</div>
+<div id="plan" data-adim="1">
+<svg class="motor-svg" viewBox="-20 -20 440 440" role="img" aria-label="Fırçasız motorun kesiti: ortada mil ve rulman, çevresinde bakır sargılı stator, dışta mıknatıslı gövde">
+<g class="m-pervane" fill="#fff"><g><path d="M200 200C214 160 232 92 214 8Q206 -14 194 -4C178 60 186 150 200 200Z"/><g transform="rotate(180 200 200)"><path d="M200 200C214 160 232 92 214 8Q206 -14 194 -4C178 60 186 150 200 200Z"/></g></g></g>
+<circle cx="200" cy="200" r="166" fill="#3A0A12"/>
+<g class="m-stator" fill="#D8C4C2"><g transform="rotate(0 200 200)"><rect x="194" y="78" width="12" height="70" /><path d="M181 70Q200 63 219 70L215 80H185Z"/></g><g transform="rotate(30 200 200)"><rect x="194" y="78" width="12" height="70" /><path d="M181 70Q200 63 219 70L215 80H185Z"/></g><g transform="rotate(60 200 200)"><rect x="194" y="78" width="12" height="70" /><path d="M181 70Q200 63 219 70L215 80H185Z"/></g><g transform="rotate(90 200 200)"><rect x="194" y="78" width="12" height="70" /><path d="M181 70Q200 63 219 70L215 80H185Z"/></g><g transform="rotate(120 200 200)"><rect x="194" y="78" width="12" height="70" /><path d="M181 70Q200 63 219 70L215 80H185Z"/></g><g transform="rotate(150 200 200)"><rect x="194" y="78" width="12" height="70" /><path d="M181 70Q200 63 219 70L215 80H185Z"/></g><g transform="rotate(180 200 200)"><rect x="194" y="78" width="12" height="70" /><path d="M181 70Q200 63 219 70L215 80H185Z"/></g><g transform="rotate(210 200 200)"><rect x="194" y="78" width="12" height="70" /><path d="M181 70Q200 63 219 70L215 80H185Z"/></g><g transform="rotate(240 200 200)"><rect x="194" y="78" width="12" height="70" /><path d="M181 70Q200 63 219 70L215 80H185Z"/></g><g transform="rotate(270 200 200)"><rect x="194" y="78" width="12" height="70" /><path d="M181 70Q200 63 219 70L215 80H185Z"/></g><g transform="rotate(300 200 200)"><rect x="194" y="78" width="12" height="70" /><path d="M181 70Q200 63 219 70L215 80H185Z"/></g><g transform="rotate(330 200 200)"><rect x="194" y="78" width="12" height="70" /><path d="M181 70Q200 63 219 70L215 80H185Z"/></g><circle cx="200" cy="200" r="58"/></g>
+<g class="m-sargi" fill="#FFB14A"><g transform="rotate(0 200 200)"><rect x="186.0" y="84" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="90" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="96" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="102" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="108" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="114" width="28.0" height="4.6" rx="2.3"/><rect x="186.9" y="120" width="26.2" height="4.6" rx="2.3"/><rect x="187.8" y="126" width="24.4" height="4.6" rx="2.3"/><rect x="188.7" y="132" width="22.6" height="4.6" rx="2.3"/></g><g transform="rotate(30 200 200)"><rect x="186.0" y="84" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="90" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="96" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="102" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="108" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="114" width="28.0" height="4.6" rx="2.3"/><rect x="186.9" y="120" width="26.2" height="4.6" rx="2.3"/><rect x="187.8" y="126" width="24.4" height="4.6" rx="2.3"/><rect x="188.7" y="132" width="22.6" height="4.6" rx="2.3"/></g><g transform="rotate(60 200 200)"><rect x="186.0" y="84" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="90" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="96" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="102" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="108" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="114" width="28.0" height="4.6" rx="2.3"/><rect x="186.9" y="120" width="26.2" height="4.6" rx="2.3"/><rect x="187.8" y="126" width="24.4" height="4.6" rx="2.3"/><rect x="188.7" y="132" width="22.6" height="4.6" rx="2.3"/></g><g transform="rotate(90 200 200)"><rect x="186.0" y="84" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="90" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="96" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="102" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="108" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="114" width="28.0" height="4.6" rx="2.3"/><rect x="186.9" y="120" width="26.2" height="4.6" rx="2.3"/><rect x="187.8" y="126" width="24.4" height="4.6" rx="2.3"/><rect x="188.7" y="132" width="22.6" height="4.6" rx="2.3"/></g><g transform="rotate(120 200 200)"><rect x="186.0" y="84" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="90" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="96" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="102" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="108" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="114" width="28.0" height="4.6" rx="2.3"/><rect x="186.9" y="120" width="26.2" height="4.6" rx="2.3"/><rect x="187.8" y="126" width="24.4" height="4.6" rx="2.3"/><rect x="188.7" y="132" width="22.6" height="4.6" rx="2.3"/></g><g transform="rotate(150 200 200)"><rect x="186.0" y="84" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="90" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="96" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="102" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="108" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="114" width="28.0" height="4.6" rx="2.3"/><rect x="186.9" y="120" width="26.2" height="4.6" rx="2.3"/><rect x="187.8" y="126" width="24.4" height="4.6" rx="2.3"/><rect x="188.7" y="132" width="22.6" height="4.6" rx="2.3"/></g><g transform="rotate(180 200 200)"><rect x="186.0" y="84" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="90" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="96" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="102" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="108" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="114" width="28.0" height="4.6" rx="2.3"/><rect x="186.9" y="120" width="26.2" height="4.6" rx="2.3"/><rect x="187.8" y="126" width="24.4" height="4.6" rx="2.3"/><rect x="188.7" y="132" width="22.6" height="4.6" rx="2.3"/></g><g transform="rotate(210 200 200)"><rect x="186.0" y="84" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="90" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="96" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="102" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="108" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="114" width="28.0" height="4.6" rx="2.3"/><rect x="186.9" y="120" width="26.2" height="4.6" rx="2.3"/><rect x="187.8" y="126" width="24.4" height="4.6" rx="2.3"/><rect x="188.7" y="132" width="22.6" height="4.6" rx="2.3"/></g><g transform="rotate(240 200 200)"><rect x="186.0" y="84" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="90" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="96" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="102" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="108" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="114" width="28.0" height="4.6" rx="2.3"/><rect x="186.9" y="120" width="26.2" height="4.6" rx="2.3"/><rect x="187.8" y="126" width="24.4" height="4.6" rx="2.3"/><rect x="188.7" y="132" width="22.6" height="4.6" rx="2.3"/></g><g transform="rotate(270 200 200)"><rect x="186.0" y="84" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="90" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="96" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="102" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="108" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="114" width="28.0" height="4.6" rx="2.3"/><rect x="186.9" y="120" width="26.2" height="4.6" rx="2.3"/><rect x="187.8" y="126" width="24.4" height="4.6" rx="2.3"/><rect x="188.7" y="132" width="22.6" height="4.6" rx="2.3"/></g><g transform="rotate(300 200 200)"><rect x="186.0" y="84" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="90" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="96" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="102" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="108" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="114" width="28.0" height="4.6" rx="2.3"/><rect x="186.9" y="120" width="26.2" height="4.6" rx="2.3"/><rect x="187.8" y="126" width="24.4" height="4.6" rx="2.3"/><rect x="188.7" y="132" width="22.6" height="4.6" rx="2.3"/></g><g transform="rotate(330 200 200)"><rect x="186.0" y="84" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="90" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="96" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="102" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="108" width="28.0" height="4.6" rx="2.3"/><rect x="186.0" y="114" width="28.0" height="4.6" rx="2.3"/><rect x="186.9" y="120" width="26.2" height="4.6" rx="2.3"/><rect x="187.8" y="126" width="24.4" height="4.6" rx="2.3"/><rect x="188.7" y="132" width="22.6" height="4.6" rx="2.3"/></g></g>
+<g class="m-govde"><path fill="#fff" fill-rule="evenodd" d="M200 34a166 166 0 1 0 0 332a166 166 0 1 0 0-332ZM200 48a152 152 0 1 1 0 304a152 152 0 1 1 0-304Z"/><path d="M349.9 206.5A150 150 0 0 1 337.9 259.1L325.9 254.0A137 137 0 0 0 336.9 206.0Z" fill="#FF6A5C"/><path d="M332.2 270.9A150 150 0 0 1 298.5 313.1L290.0 303.3A137 137 0 0 0 320.7 264.8Z" fill="#5B86FF"/><path d="M288.3 321.2A150 150 0 0 1 239.7 344.6L236.3 332.1A137 137 0 0 0 280.7 310.7Z" fill="#FF6A5C"/><path d="M227.0 347.6A150 150 0 0 1 173.0 347.6L175.4 334.8A137 137 0 0 0 224.6 334.8Z" fill="#5B86FF"/><path d="M160.3 344.6A150 150 0 0 1 111.7 321.2L119.3 310.7A137 137 0 0 0 163.7 332.1Z" fill="#FF6A5C"/><path d="M101.5 313.1A150 150 0 0 1 67.8 270.9L79.3 264.8A137 137 0 0 0 110.0 303.3Z" fill="#5B86FF"/><path d="M62.1 259.1A150 150 0 0 1 50.1 206.5L63.1 206.0A137 137 0 0 0 74.1 254.0Z" fill="#FF6A5C"/><path d="M50.1 193.5A150 150 0 0 1 62.1 140.9L74.1 146.0A137 137 0 0 0 63.1 194.0Z" fill="#5B86FF"/><path d="M67.8 129.1A150 150 0 0 1 101.5 86.9L110.0 96.7A137 137 0 0 0 79.3 135.2Z" fill="#FF6A5C"/><path d="M111.7 78.8A150 150 0 0 1 160.3 55.4L163.7 67.9A137 137 0 0 0 119.3 89.3Z" fill="#5B86FF"/><path d="M173.0 52.4A150 150 0 0 1 227.0 52.4L224.6 65.2A137 137 0 0 0 175.4 65.2Z" fill="#FF6A5C"/><path d="M239.7 55.4A150 150 0 0 1 288.3 78.8L280.7 89.3A137 137 0 0 0 236.3 67.9Z" fill="#5B86FF"/><path d="M298.5 86.9A150 150 0 0 1 332.2 129.1L320.7 135.2A137 137 0 0 0 290.0 96.7Z" fill="#FF6A5C"/><path d="M337.9 140.9A150 150 0 0 1 349.9 193.5L336.9 194.0A137 137 0 0 0 325.9 146.0Z" fill="#5B86FF"/><circle cx="200" cy="200" r="36" fill="#3A0A12"/><circle cx="200" cy="200" r="28" fill="none" stroke="#fff" stroke-width="9" stroke-dasharray="9 8.6"/><circle cx="200" cy="200" r="15" fill="#fff"/></g>
+</svg>
+<p class="kucuk">Yol planımız (adımlara tıklayın):</p>
+<details name="adim" open data-adim="1"><summary><span>Adım 1</span> Yeniden sarma</summary><p>Hazır bir motorun sargısını söküp kendimiz yeniden sarıyoruz. Tel kalınlığı ve sarım sayısının itkiyi, akımı ve ısınmayı nasıl değiştirdiğini ölçerek öğreniyoruz.</p></details><details name="adim" data-adim="2"><summary><span>Adım 2</span> Kendi motor gövdemiz</summary><p>Hazır stator ve mıknatısları kullanarak motorun dışta dönen çan biçimli gövdesini, milini ve rulman yuvalarını kendimiz tasarlayıp ürettiriyoruz.</p></details><details name="adim" data-adim="3"><summary><span>Adım 3</span> Test tezgâhı</summary><p>Kendi motorumuzu, hazır motorla aynı pervanede kendi itki test tezgâhımızda karşılaştırıyoruz: itki, çekilen akım, sıcaklık ve titreşim.</p></details><details name="adim" data-adim="4"><summary><span>Adım 4</span> İHA’da uçuş</summary><p>Dört motor da testleri geçer ve birbiriyle uyumlu çıkarsa, önce yer testleri, ardından kısa ve alçak uçuşlarla İHA’mızda deniyoruz.</p></details>
+<p class="kucuk">Kendi motorumuz, hazır motorla aynı pervanede itki, akım ve sıcaklık testlerini geçmeden İHA'ya takılmaz.</p>
+</div>
+</div>
+<p class="kucuk kaynak">KAAN motor bilgisi: TUSAŞ Dergisi 141. sayı (2025) ve basın açıklamaları.</p>
+</div></section>
+
+<section class="yol pay"><div class="ic">
+<h2>Yol haritamız</h2>
+<div class="rota"><svg viewBox="0 0 1200 290" preserveAspectRatio="none" aria-hidden="true"><path d="M2 286C92 286 112 284 202 262C292 240 312 228 402 206C492 184 512 162 602 140C692 118 712 86 802 64C892 42 912 22 1002 0C1092 -22 1110 -28 1200 -50" fill="none" stroke="#1E3A8A" stroke-width="5" stroke-dasharray="4 14" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg><ol><li class="bitti" style="--y:286px"><h3>Kasım 2026</h3><p>Takımımız 20 Kasım’da kuruldu.</p></li><li class="simdi" style="--y:262px"><img src="gorsel/ucus.webp" alt="" width="200" height="118" loading="lazy"><h3>Aralık – Ocak</h3><p>İHA tasarımı ve ekipman seçimi.</p><strong>Şu an</strong></li><li class="" style="--y:206px"><h3>Şubat 2027</h3><p>Raspberry Pi tabanlı prototip İHA.</p></li><li class="" style="--y:140px"><h3>Test uçuşları</h3><p>Önce spor salonunda, sonra açık alanda.</p></li><li class="" style="--y:64px"><h3>Rapor &amp; video</h3><p>Proje Sunum Raporu, hazırlık ve görev videosu.</p></li><li class="" style="--y:0px"><h3>Final</h3><p>TEKNOFEST 2027 final yarışması.</p></li></ol></div>
+<div class="iki">
+<div><h3>Prototip İHA</h3><p>Raspberry Pi görev bilgisayarı, C++ ile yazılmış kritik yazılımlar. Amaç: görev algoritmasını test edip doğrulamak.</p></div>
+<div><h3>Yarışma İHA'sı</h3><p>Verilog ile tasarlanan FPGA görüntüleme modülü, kendi elektronik kartlarımız, kendi tasarımımızla ürettirilen gövde. Her biri testini geçtikçe İHA'ya girer.</p></div>
+</div>
+</div></section>
+
+<section class="ihtiyac pay"><div class="ic">
+<h2>İhtiyaçlarımız</h2>
+<p class="dev">125.000 TL+</p>
+<div>
+<p class="ozet2">Uçan ilk aracımızın tahmini bütçesi: uçuş seti, batarya, kumanda ve Raspberry Pi. Kendi kartlarımız, gövdemiz, FPGA ve motor projemiz bunun dışında. Kesin tutar, ekipman seçimimiz tamamlandığında netleşecek.</p>
+<p class="kucuk">İlk uçuş denemelerini okulumuzun kapalı spor salonunda, GPS gerektiren otonom görev testlerini açık alanda yapacağız. Hepsi güvenlik önlemleriyle ve danışmanımızın gözetiminde.</p>
+</div>
+<div><details name="ihtiyac" open><summary>Motor, ESC ve pervane seti</summary><p>İHA’yı havada tutan güç sistemi. Güvenlik için hazır ve test edilmiş ürünler kullanıyoruz.</p></details><details name="ihtiyac"><summary>Uçuş kontrol sistemi, kumanda ve telemetri</summary><p>Şartname, şifreli kumanda ve sinyal kesildiğinde 5 saniye içinde devreye giren güvenlik modu istiyor.</p></details><details name="ihtiyac"><summary>Raspberry Pi ve FPGA geliştirme kartları</summary><p>Pi, prototipte görev bilgisayarı. FPGA kartı, kendi görüntüleme modülümüzün temeli.</p></details><details name="ihtiyac"><summary>Kamera ve görüntü işleme donanımı</summary><p>ArUco kodlarını ve yazıları okuyacak kamera ile kendi modülümüz için çıplak kamera sensörü.</p></details><details name="ihtiyac"><summary>Batarya (LiPo) ve şarj ekipmanı</summary><p>LiPo bataryalar, dengeli şarj cihazı ve yangına karşı güvenli şarj çantası.</p></details><details name="ihtiyac"><summary>Özel şase, aksam ve PCB üretimi</summary><p>Kendi tasarladığımız gövde parçalarının ve elektronik kartlarımızın üretimi.</p></details><details name="ihtiyac"><summary>Yedek parça ve test sarf malzemeleri</summary><p>Testlerde kırılan pervane ve kollar, konnektörler, itki test tezgâhı malzemeleri.</p></details><details name="ihtiyac"><summary>Kendi motor projemiz</summary><p>Stator, mıknatıs, sargı teli, rulman ve karşılaştırma için deneme motorları. Bu kalem tamamen sponsor desteğine bağlı.</p></details></div>
+</div></section>
+
+<section id="kademeler" class="kademe pay"><div class="ic">
+<p class="ad">Destek modelimiz</p>
+<h2>Adım adım, karşılıklı güvenle.</h2>
+<p class="metin">Her kademe bir öncekinin tüm haklarını içerir. Firmalar iş birliğine diledikleri kademeden başlayabilir.</p>
+<div class="basamak"><article class="k1"><p class="no">Kademe 1</p><h3>Uzman görüşü</h3><p class="kisa">Teknik görüş ve mentorluk</p><p class="hak">Destekçi hakları</p><ul><li>Katkının takım sunumlarımızda ve tanıtım materyallerimizde teşekkürle belirtilmesi.</li><li>Firmanın açılacak sosyal medya hesaplarımızda tanıtılması.</li><li>Firma uzmanlarına okulumuzda söyleşi veya atölye düzenleme imkânı.</li><li>Proje gelişimimizin firma ile düzenli olarak paylaşılması.</li></ul></article><article class="k2"><p class="no">Kademe 2</p><h3>Malzeme</h3><p class="kisa">Parça, ekipman veya üretim desteği</p><p class="hak">Destekçi hakları</p><ul><li>Uzman Görüşü Destekçisi kademesinin tüm hakları.</li><li>Bağışlanan ürünün İHA’mızda kullanıldığının tanıtım içeriklerimizde belirtilmesi.</li><li>Firma logosunun takım tişörtlerimizde ve polarlarımızda yer alması.</li><li>Firma logosunun İHA’mızın kollarından birinde yer alması.*</li><li>Ürünle ilgili test ve uçuş sonuçlarımızın firma ile paylaşılması.</li></ul></article><article class="k3"><p class="no">Kademe 3</p><h3>Ana sponsor</h3><p class="kisa">Maddi destek, makbuz karşılığı</p><p class="hak">Ana sponsor hakları</p><ul><li>Önceki kademelerin tüm hakları.</li><li>Firma logosunun İHA’mızın gövde kapağında en büyük boyutta yer alması.*</li><li>Firma logosunun takım tişörtü ve polarlarımızın ön yüzünde yer alması.</li><li>Firma logosunun yarışma alanındaki takım masamızda ve brandamızda yer alması.*</li><li>Tüm basılı ve dijital tanıtım materyallerimizde öncelikli logo yeri.</li><li>Yarışma sonrasında firmaya özel proje sunumu.</li></ul></article></div>
+<p class="kucuk">* Yarışma alanındaki logo ve tanıtım uygulamaları (İHA üzeri, takım masası, branda) TÜBİTAK / TEKNOFEST onayına tabidir; logo boyutları bu onaya göre belirlenir.</p>
+</div></section>
+
+<section class="surec pay"><div class="ic">
+<h2>Destek süreci</h2>
+<ol>
+<li><h3>Okulumuz adına</h3><p>Takımımız, MEB'e bağlı resmî bir lise olan Beşiktaş Atatürk Anadolu Lisesi bünyesindedir. Maddi destekler doğrudan okulumuz adına alınır.</p></li>
+<li><h3>Makbuz karşılığı</h3><p>Nakdî ve aynî (malzeme) bağışlar için okulumuz tarafından makbuz düzenlenir.</p></li>
+<li><h3>Vergi avantajı</h3><p>Kamu okullarına makbuz karşılığı yapılan bağışlar, Gelir Vergisi Kanunu md. 89 ve Kurumlar Vergisi Kanunu md. 10 kapsamında, yasal sınırlar dâhilinde vergi matrahından indirilebilir. Oran ve koşullar için mali müşavirinize danışmanızı öneririz.</p></li>
+</ol>
+</div></section>
+</main>
+
+<footer id="iletisim" class="iletisim gok">
+<svg class="kopru" viewBox="0 0 1600 220" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><g fill="none" stroke="#0A1240"><path stroke-width="1.6" d="M492 36V150M514 50V150M536 64V150M558 76V150M580 87V150M602 97V150M624 107V150M646 115V150M668 122V150M690 128V150M712 132V150M734 136V150M756 139V150M778 140V150M800 141V150M822 140V150M844 139V150M866 136V150M888 132V150M910 128V150M932 122V150M954 115V150M976 107V150M998 97V150M1020 87V150M1042 76V150M1064 64V150M1086 50V150M1108 36V150"/><path stroke-width="4" d="M250 158L470 20Q800 262 1130 20L1350 158"/><path stroke-width="8" d="M0 152H1600"/></g><path fill="#0A1240" d="M460 10h8v200h-8zM474 10h8v200h-8zM460 40h22v7h-22zM460 92h22v7h-22zM1118 10h8v200h-8zM1132 10h8v200h-8zM1118 40h22v7h-22zM1118 92h22v7h-22zM0 220V118Q70 92 150 112T300 134Q390 140 455 178Q800 196 1145 178Q1210 136 1310 128T1470 104Q1540 96 1600 120V220Z"/></svg>
+<div class="ic">
+<h2>Desteğiniz için teşekkür ederiz.</h2>
+<div class="kisiler">
+<div><p>E-posta</p><h3><a href="mailto:baalihagelistirmegrubu@gmail.com" class="eposta">baalihagelistirmegrubu<wbr>@gmail.com</a></h3></div>
+<div><p>Instagram</p><h3><a href="https://www.instagram.com/baal_maviufuk/" target="_blank" rel="noopener">@baal_maviufuk</a></h3></div>
+</div>
+<p class="son">BAAL İHA Geliştirme Grubu, Beşiktaş Atatürk Anadolu Lisesi, İstanbul</p>
+<div class="ucus" data-derinlik="-1"><img src="gorsel/ucus.webp" width="1500" height="654" alt="" loading="lazy"></div>
+</div></footer>
+
+<script>
+(function(){
+  var $$=function(s,k){return Array.prototype.slice.call((k||document).querySelectorAll(s))};
+  var sec=function(l,b){l.forEach(function(x){x.setAttribute('aria-pressed',x===b)})};
+
+  // Menü: kaydırınca incelir, bulunulan bölümü işaretler
+  var menu=document.querySelector('.menu'),bag=$$('.bag a'),hed=bag.map(function(a){return document.querySelector(a.getAttribute('href'))});
+  var menuY=function(){menu.classList.toggle('ince',scrollY>40);var s=-1;hed.forEach(function(e,n){var k=e.getBoundingClientRect();if(k.top<innerHeight*.4&&k.bottom>innerHeight*.4)s=n});
+    bag.forEach(function(a,n){n===s?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current')})};
+  menuY();addEventListener('scroll',menuY,{passive:true});
+
+  // Görev: soru seçilince İHA kutunun üstüne uçar
+  var S=[
+    {yer:'A-1',b:'Evet',m:'P101 kutusu A-1 konumunda tespit edildi.'},
+    {yer:'C-2',soru:'B-3',b:'Hayır',m:'K220 kutusu B-3’te değil, C-2 konumunda tespit edildi.'},
+    {yer:'B-4',b:'B-4',m:'M415 kutusu B-4 konumunda tespit edildi.'}];
+  var i=0,arena=document.querySelector('.arena'),pilot=document.querySelector('.pilot'),cevap=document.querySelector('.cevap'),dug=$$('.sorular button');
+  var hucre=function(y){return document.querySelector('[data-yer="'+y+'"]')};
+  var uc=function(){
+    var u=hucre(S[i].yer).querySelector('.ust').getBoundingClientRect(),a=arena.getBoundingClientRect(),w=pilot.offsetWidth,g=pilot.offsetHeight,boy=w*.5;
+    pilot.style.setProperty('--boy',boy+'px');
+    pilot.style.transform='translate('+(u.left-a.left+u.width/2-w/2)+'px,'+(u.top-a.top+u.height/2-boy-g*.62)+'px)'};
+  dug.forEach(function(b,n){b.addEventListener('click',function(){
+    i=n;sec(dug,b);$$('.sorulan,.bulundu').forEach(function(x){x.classList.remove('sorulan','bulundu')});
+    if(S[n].soru)hucre(S[n].soru).classList.add('sorulan');hucre(S[n].yer).classList.add('bulundu');
+    cevap.classList.toggle('yok',!!S[n].soru);cevap.children[0].textContent=S[n].b;cevap.children[1].textContent=S[n].m;uc()})});
+  hucre('A-1').classList.add('bulundu');uc();addEventListener('resize',uc);addEventListener('load',uc);
+
+  // Model: kaydırdıkça parçalarına ayrılır
+  var az=matchMedia('(prefers-reduced-motion: reduce)').matches,N=36,mod=document.getElementById('model'),cv=mod.querySelector('canvas'),cx=cv.getContext('2d'),K=[],son=-1;
+  var yol=function(n){return window.KARE?KARE[n]:'gorsel/kare/'+(n<10?'0':'')+n+'.webp'};
+  var ciz=function(n){for(var d=0;d<N;d++){var k=[n-d,n+d].filter(function(q){return K[q]&&K[q].complete&&K[q].naturalWidth})[0];if(k!=null)break}
+    if(k==null||k===son)return;son=k;cx.clearRect(0,0,cv.width,cv.height);cx.drawImage(K[k],0,0,cv.width,cv.height)};
+  var hedef=function(){if(az)return N-1;var r=mod.getBoundingClientRect(),t=-r.top/(r.height-innerHeight);return Math.round(Math.max(0,Math.min(1,t*1.25-.08))*(N-1))};
+  var yukle=function(){for(var n=0;n<N;n++){if(az&&n<N-1)continue;var im=K[n]=new Image();im.onload=function(){ciz(hedef())};im.src=yol(n)}};
+  if('IntersectionObserver' in window)new IntersectionObserver(function(e,o){if(e.some(function(x){return x.isIntersecting})){o.disconnect();yukle()}},{rootMargin:'1600px'}).observe(mod);else yukle();
+  addEventListener('scroll',function(){requestAnimationFrame(function(){ciz(hedef())})},{passive:true});
+
+  // Gökteki İHA fareyi hafifçe izler
+  if(!az&&matchMedia('(hover:hover)').matches)addEventListener('pointermove',function(e){
+    var x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;
+    $$('.ucus').forEach(function(u){var k=+u.dataset.derinlik;u.style.transform='translate('+x*46*k+'px,'+y*26*k+'px) rotate('+x*5*k+'deg)'})});
+
+  // Motor çizimi açık adımı gösterir
+  var plan=document.getElementById('plan');
+  $$('details',plan).forEach(function(d){d.addEventListener('toggle',function(){if(d.open)plan.dataset.adim=d.dataset.adim})});
+})();
+</script>
+</body>
+</html>

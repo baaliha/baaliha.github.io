@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><title>Görev yazılımımız</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="gorsel/simge.png">
+<style>
+@font-face{font-family:Kanit;src:url(fonts/kanit-latin-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Kanit;src:url(fonts/kanit-latin-ext-400-normal.woff2) format("woff2");font-weight:400;font-style:normal;font-display:swap;unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02CC,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:Kanit;src:url(fonts/kanit-latin-600-normal.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Kanit;src:url(fonts/kanit-latin-ext-600-normal.woff2) format("woff2");font-weight:600;font-style:normal;font-display:swap;unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02CC,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+@font-face{font-family:Kanit;src:url(fonts/kanit-latin-900-italic.woff2) format("woff2");font-weight:900;font-style:italic;font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Kanit;src:url(fonts/kanit-latin-ext-900-italic.woff2) format("woff2");font-weight:900;font-style:italic;font-display:swap;unicode-range:U+0100-0130,U+0132-0151,U+0154-02BA,U+02BD-02C5,U+02C7-02CC,U+1E00-1E9F,U+20A0-20AB,U+20AD-20C0}
+:root{--gece:#0A1240;--bordo:#6B1A1A;--gunes:#FFB14A;--gun:#DCE7FF;--mavi:#2F5FF0}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--gun);color:var(--gece);font:400 1.125rem/1.6 Kanit,system-ui,sans-serif;overflow-x:clip}
+p{margin:0}a{color:inherit}h1,h2{font-weight:900;font-style:italic;line-height:1;margin:0;text-wrap:balance}
+:focus-visible{outline:3px solid var(--mavi);outline-offset:3px}
+.ic{max-width:1240px;margin-inline:auto;padding-inline:clamp(20px,5vw,72px)}
+.geri{display:inline-flex;align-items:center;min-height:48px;margin-top:18px;font-weight:600;text-decoration:none}
+h1{font-size:clamp(3rem,9.5vw,7rem);line-height:.9;margin:clamp(18px,4vw,44px) 0 20px}
+.giris{max-width:58ch;font-size:1.2rem}
+.akis{list-style:none;padding:0;margin:clamp(28px,4vw,48px) 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:56px}
+.akis li{background:var(--gece);color:#fff;padding:20px 24px;position:relative}
+.akis b{font-size:1.35rem;color:var(--gunes);display:block;line-height:1.3}
+.akis li+li::before{content:"\21C4";position:absolute;left:-56px;width:56px;top:50%;translate:0 -50%;text-align:center;font-size:2rem;line-height:1;color:var(--gece)}
+h2{font-size:clamp(1.9rem,4vw,3rem);margin:clamp(44px,6vw,80px) 0 .5em}
+h3{font-size:1.3rem;font-weight:600;margin:0 0 .2em}
+.adim{list-style:none;counter-reset:a;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:28px 48px}
+.adim li{counter-increment:a;border-top:6px solid var(--gece);padding-top:14px}
+.adim h3::before{content:counter(a) ". "}
+.karar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.karar div{background:var(--gece);color:#fff;padding:20px 24px}.karar h3{color:var(--gunes)}
+.dar{max-width:62ch}.dar+.dar{margin-top:.8em}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:12px 16px 12px 0;border-bottom:1px solid rgba(10,18,64,.25);vertical-align:top}
+.gizli{background:var(--bordo);color:#fff;padding:clamp(24px,4vw,44px);margin:clamp(44px,6vw,80px) 0 80px}.gizli h2{margin-top:0}
+.gizli a{overflow-wrap:anywhere;font-weight:600}
+@media(max-width:760px){.akis,.karar{grid-template-columns:1fr}.akis{gap:44px}.akis li+li::before{content:"\21C5";left:0;width:100%;top:-22px}}
+</style></head><body><main class="ic">
+<a class="geri" href="index.html#yapilanlar">← Siteye dön</a>
+<h1>Görev yazılımımız</h1>
+<p class="giris">Panelden bir kutu seçiyoruz, İHA o kutunun konumuna kendi başına uçuyor ve cevabı panele yolluyor. Paneli ve görev programını takım üyelerimiz yazıyor.</p>
+<ol class="akis"><li><b>Panel</b>Soruyu gönderir, cevabı gösterir.</li><li><b>Görev programı</b>Uçuşu yönetir, ArUco kararını verir.</li><li><b>ArduPilot</b>İHA'yı uçurur. Şimdilik simülasyonda.</li></ol>
+<h2>Bir görevde neler oluyor</h2>
+<ol class="adim">
+<li><h3>Görev gönderilir</h3>Panel, kutunun yerini ve işaret numarasını İHA'ya yollar. Cevap gelmezse üç kez dener.</li>
+<li><h3>Kalkış ve gidiş</h3>İHA kendi başına kalkar ve hedefe uçar. Panel aşamayı, irtifayı ve kalan mesafeyi gösterir.</li>
+<li><h3>Karar</h3>Program görüntüdeki işaretleri okur ve sorulan kutuyla karşılaştırır.</li>
+<li><h3>İniş</h3>Sonuç panele gider, İHA iner ve motorlarını durdurur.</li>
+</ol>
+<h2>Üç cevap</h2>
+<div class="karar"><div><h3>Bulundu</h3>Sorulan kutunun işareti görünüyor.</div><div><h3>Yanlış yerde</h3>Orada bir kutu var ama sorulan kutu değil.</div><div><h3>Bulunamadı</h3>Hiçbir işaret okunamadı.</div></div>
+<h2>Bir şey ters giderse</h2>
+<p class="dar">ArduPilot'tan beklenen cevap birkaç saniye içinde gelmezse program görevi bırakır, nedenini panele yazar ve eve dönüş ister.</p>
+<div id="testler" hidden><h2>Ölçtüklerimiz</h2><table><thead><tr><th>Test</th><th>Sonuç</th></tr></thead><tbody></tbody></table></div>
+<h2>Şu anki durum</h2>
+<p class="dar">Görev, ArduPilot simülasyonunda baştan sona uçuyor. Görüntü şimdilik kameradan değil, hazır fotoğraftan okunuyor. Gerçek araçta henüz uçmadı.</p>
+<section class="gizli"><h2>Kod neden burada yok?</h2><p class="dar">Yarışma sürerken kaynak kodumuzu yayımlamıyoruz. Jüri üyelerine, danışmanlara ve destekçilerimize seve seve gösterir, satır satır anlatırız.</p><p class="dar"><a href="mailto:baalihagelistirmegrubu@gmail.com">baalihagelistirmegrubu@gmail.com</a></p></section>
+</main>
+<script src="yapilanlar.js"></script>
+<script>
+(window.TESTLER||[]).forEach(function(t){var r=document.querySelector('#testler tbody').insertRow();r.insertCell().textContent=t[0];r.insertCell().textContent=t[1];document.getElementById('testler').hidden=false});
+</script></body></html>

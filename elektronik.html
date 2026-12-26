@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><title>Devre Atölyesi</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="logo.png"><link rel="stylesheet" href="yazi.css">
+<style>
+:root{color-scheme:dark;--gece:#0A1240;--pan:#14205c;--cz:#2c3a80;--mavi:#2F5FF0;--gunes:#FFB14A;--kizil:#FF6B5E;--ye:#7CF0A8;--mut:#b9c3ec}
+*{box-sizing:border-box;min-width:0}html,body{height:100%;margin:0}
+body{background:var(--gece);color:#fff;font:400 16px/1.5 Kanit,system-ui,sans-serif;display:flex;flex-direction:column}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer;background:var(--pan);border:1px solid var(--cz);border-radius:6px;min-height:44px;padding:0 14px}
+button:hover{border-color:var(--gunes)}button:disabled{opacity:.4;cursor:default}
+button[aria-pressed=true]{background:var(--gunes);color:var(--gece);border-color:var(--gunes)}
+.ana{background:var(--gunes);color:var(--gece);font-weight:600;border-color:var(--gunes)}.ana:hover{background:#fff}
+input,select{background:#0a1038;border:1px solid var(--cz);border-radius:6px;min-height:44px;padding:0 10px;font-size:16px;width:100%}
+:focus-visible{outline:3px solid var(--gunes);outline-offset:2px}a{color:var(--gunes)}
+h1,h2,h3{font-family:Kanit,sans-serif;font-weight:900;font-style:italic;line-height:1.05;margin:0}p{margin:.6em 0}ul{padding-left:1.1em;margin:.5em 0}li{margin:.3em 0}
+.k{color:var(--mut);font-size:14px}.f{font-weight:600;background:#0a1038;padding:8px 12px;border-radius:6px}
+.tb{overflow-x:auto;margin:.7em 0}table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--cz)}th{color:var(--mut);font-weight:400}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+#ust{display:flex;align-items:center;gap:12px;padding:8px 16px;border-bottom:1px solid var(--cz);flex-wrap:wrap}#ust img{width:44px;height:44px}#ust h1{font-size:24px;margin-right:auto}
+#ben{color:var(--gunes);font-weight:600}
+#say{flex:1;min-height:0;overflow:auto}.ic{max-width:1080px;margin:0 auto;padding:24px 16px 60px}
+.don{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 24px;padding:18px 0;border-top:1px solid var(--cz)}.don h2{font-size:30px;color:var(--gunes)}
+.gv{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;text-align:left;width:100%;padding:10px 16px;margin-bottom:8px;gap:12px;transform:none}
+.gv b{font-weight:600;font-size:18px;display:block}.gv i{font-style:normal;font-weight:600}.gv.ok{border-color:var(--ye)}.gv.ok i{color:var(--ye)}
+#bas{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center;min-height:100%}#bas h2{font-size:clamp(38px,6vw,64px)}#bas svg{width:100%;height:auto;background:#F5F4EF;border-radius:8px}
+#bas label{display:block;margin:16px 0}
+@media(max-width:700px){.don{grid-template-columns:1fr}#bas{grid-template-columns:1fr;gap:20px}#ust h1{font-size:19px}#ust button{padding:0 10px}}
+</style>
+<header id="ust"><a href="test.html" aria-label="Kendini test et sayfası"><img src="logo.png" alt=""></a><h1>Devre Atölyesi</h1><span id="ben"></span><button id="bGor">Görevler</button><button id="bTak">Takım</button><button id="bKay">Kayıt</button></header>
+<main id="say"></main>
+<style>
+#oda{flex:1;min-height:0;display:grid;grid-template-columns:380px minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+#brf{overflow:auto;padding:16px;border-right:1px solid var(--cz)}#brf h2{font-size:30px;margin:4px 0 10px}#brf .ger{border-top:1px solid var(--cz);margin-top:16px;padding-top:10px}
+#is{position:relative;display:flex;flex-direction:column;overflow:hidden}
+#cub{display:flex;gap:6px;padding:8px;overflow-x:auto;background:var(--pan);align-items:center}#cub>*{flex:none}#cub select{width:auto}#cub input{width:84px}#gon{position:sticky;right:0;margin-left:auto;box-shadow:-10px 0 14px var(--pan)}#cub label{display:flex;align-items:center;gap:6px;font-size:14px}
+#cvk{flex:1;position:relative;min-height:0;overflow:hidden}#cv{position:absolute;inset:0;width:100%;height:100%;touch-action:none;display:block}
+#yak{position:absolute;right:8px;bottom:8px;display:flex;flex-direction:column;gap:6px}#yak button{width:44px;padding:0}
+#ozl{position:absolute;left:8px;right:60px;bottom:8px;display:flex;gap:6px;flex-wrap:wrap;align-items:center;background:var(--pan);border:1px solid var(--cz);border-radius:8px;padding:6px 10px;width:fit-content}#ozl select{width:auto}
+#dur{background:#0a1038;padding:7px 12px;font-size:14px;min-height:36px;color:var(--mut)}#dur b{color:#fff}
+#hat{max-height:150px;overflow:auto;background:#0a1038;border-top:1px solid var(--cz);font-size:14px}#hat button{display:block;width:100%;text-align:left;border:0;border-bottom:1px solid var(--cz);border-radius:0;background:none;min-height:36px;color:#ffb8b0}#hat p{margin:8px 12px;color:var(--ye)}
+#frm{overflow:auto;padding:20px;max-width:640px}#frm label{display:block;margin-bottom:14px}#frm span{display:flex;align-items:center;gap:10px}#frm em{font-style:normal;color:var(--mut);width:64px}
+#ser{background:#04081f;border-radius:6px;padding:10px;height:220px;overflow:auto;font:14px/1.5 ui-monospace,Consolas,monospace;color:#9fe8b8;white-space:pre;margin:10px 0}
+#ozel{flex:1;min-height:0;position:relative;overflow:hidden;display:flex;flex-direction:column}
+#mob{display:none}
+@media(min-width:801px){#cub{flex-wrap:wrap;overflow:visible}}
+@media(max-width:800px){#oda{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr)}#mob{display:flex;gap:6px;padding:6px 8px;background:var(--pan)}#mob button{flex:1}#oda[data-g=b] #is,#oda[data-g=c] #brf{display:none}#brf{border:0}.oda-ac #ust{display:none}}
+</style>
+<section id="oda" hidden data-g="b"><div id="mob"><button data-g="b">Görev</button><button data-g="c">Çalışma</button></div>
+<div id="brf"></div><div id="is"><div id="cub" role="toolbar" aria-label="Araçlar"></div><div id="cvk"><canvas id="cv" aria-label="Çizim alanı" tabindex="0"></canvas><div id="yak"><button id="zA" aria-label="Yakınlaş">+</button><button id="zU" aria-label="Uzaklaş">−</button><button id="zS" aria-label="Sığdır">⤢</button></div><div id="ozl" hidden></div></div><div id="frm" hidden></div><div id="ozel" hidden></div><div id="hat" hidden></div><div id="dur" role="status"></div></div></section>
+<style>
+dialog{background:var(--pan);color:#fff;border:1px solid var(--cz);border-radius:10px;padding:22px;width:min(620px,calc(100vw - 24px));max-height:88vh;overflow:auto}dialog::backdrop{background:rgba(4,8,31,.75)}dialog h2{font-size:32px;margin-bottom:8px}
+.sn{list-style:none;padding:0}.sn li{padding:7px 0;border-bottom:1px solid var(--cz);display:flex;gap:10px}.sn li::before{content:"✕";color:var(--kizil);font-weight:600}.sn li.ok::before{content:"✓";color:var(--ye)}
+.dug{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.duman{position:relative;background:#3a1220;border:1px solid var(--kizil);border-radius:8px;padding:12px 14px 12px 70px;margin:10px 0}
+.duman i{position:absolute;left:24px;bottom:12px;width:18px;height:18px;border-radius:50%;background:#aab;opacity:0;animation:du 1.8s infinite}.duman i:nth-child(2){animation-delay:.6s;left:32px}.duman i:nth-child(3){animation-delay:1.2s;left:18px}@keyframes du{0%{opacity:.8;transform:none}100%{opacity:0;transform:translateY(-52px) scale(2.2)}}
+#uc{width:100%;height:min(56vh,440px);display:block;border-radius:8px;background:#0a1038;touch-action:none}#dlg.gen{width:min(940px,calc(100vw - 24px))}
+textarea{width:100%;height:110px;background:#0a1038;color:#fff;border:1px solid var(--cz);border-radius:6px;font:13px ui-monospace,monospace;padding:8px}
+.gal td,.gal th{text-align:center;padding:4px}.gal td:first-child{text-align:left;font-weight:600;font-size:16px;white-space:nowrap}.gal button{min-width:44px;padding:0 6px;border-color:var(--ye)}.gal tr td:last-child{color:var(--gunes);font-weight:600}
+</style>
+<dialog id="dlg"></dialog>
+<script src="elek-cekirdek.js"></script><script src="elek-gorev.js"></script><script src="elek-ayar.js"></script><script src="atolye.js"></script>
+</body></html>
