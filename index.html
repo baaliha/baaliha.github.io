@@ -11,6 +11,8 @@
 <meta property="og:url" content="https://baaliha.github.io/">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0A1240">
+<link rel="alternate" hreflang="en" href="https://baaliha.github.io/en.html">
+<link rel="alternate" hreflang="tr" href="https://baaliha.github.io/">
 <link rel="icon" type="image/png" href="simge.png">
 <link rel="preload" href="kanit-latin-900-italic.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -55,6 +57,9 @@ strong{font-weight:600}
 .bag a{display:flex;align-items:center;font-weight:600;text-decoration:none;white-space:nowrap;border-block:4px solid transparent}
 .bag a:hover{color:var(--gunes)}
 .bag a[aria-current]{color:var(--gunes);border-bottom-color:var(--gunes)}
+@media(max-width:520px){.bag a[href="#motor"]{display:none}}
+.logo{flex:none}
+.bag .dil{border:2px solid currentColor;height:36px;align-self:center;padding:0 9px}
 .menu.ince{background:var(--gece)}
 .menu.ince .ic{padding-top:0;align-items:center}
 .menu.ince .logo img{width:50px}
@@ -301,7 +306,10 @@ h2,.biz h2,.iletisim h2{font-size:min(10.4vw,4.5rem)}
 @media(max-width:760px){.isler{columns:1}}
 
 /* Kendini test et */
-@media(max-width:1100px){.bag .genis{display:none}}
+@media(max-width:1240px){.bag .genis{display:none}}
+@media(min-width:1241px) and (max-width:1440px){.bag{gap:18px}}
+@media(min-width:901px) and (max-width:1000px){.bag{gap:14px}}
+@media(max-width:400px){.menu .ic{gap:8px;padding-inline:12px}.logo img{width:64px}.bag{gap:8px}.yarisma{margin-left:66px}}
 .test{background:var(--gunes);color:var(--gece);overflow:hidden}
 .test .ic{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:48px clamp(32px,6vw,96px);align-items:center}
 .test .ad{color:var(--bordo)}
@@ -322,7 +330,7 @@ h2,.biz h2,.iletisim h2{font-size:min(10.4vw,4.5rem)}
 
 <nav class="menu" aria-label="Ana menü"><div class="ic">
 <a class="logo" href="#ust" aria-label="Sayfanın başına dön"><img src="logo.webp" width="360" height="360" alt="BAAL İHA Geliştirme Grubu logosu"></a>
-<div class="bag"><a href="#gorev">Görev</a><a href="#model">3D Model</a><a class="genis" href="#yapilanlar">Yaptıklarımız</a><a class="genis" href="#test">Kendini Test Et</a><a href="#motor">Motor</a><a href="#kademeler">Destek</a><a href="#iletisim">İletişim</a></div>
+<div class="bag"><a href="#gorev">Görev</a><a href="#model">3D Model</a><a class="genis" href="#yapilanlar">Yaptıklarımız</a><a class="genis" href="#test">Kendini Test Et</a><a href="#motor">Motor</a><a href="#kademeler">Destek</a><a href="#iletisim">İletişim</a><a class="dil" href="en.html" lang="en" hreflang="en" aria-label="English version">EN</a></div>
 </div></nav>
 
 <header id="ust" class="acilis gok">
